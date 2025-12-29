@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo List</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-[#1B211A] flex items-center justify-center">
+
+  <div class="bg-[#628141] w-[420px] rounded-3xl p-8 shadow-xl">
+    
+    <h1 class="text-white text-2xl font-semibold text-center mb-8">
+      Todo List
+    </h1>
+
+    <div class="flex mb-6">
+      <input
+        id="task"
+        type="text"
+        placeholder="Enter task"
+        class="flex-1 h-12 rounded-l-md px-4 outline-none"
+      />
+
+      <button
+        id="add"
+        class="bg-red-600 text-white px-6 h-12 rounded-r-md hover:bg-red-700 transition"
+      >
+        Add Task
+      </button>
+    </div>
+
+    <!-- Tasks will appear here -->
+    <div id="todos" class="space-y-3"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
